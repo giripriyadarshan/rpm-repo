@@ -2,7 +2,7 @@
 
 Signed RPM repository for [Grafr](https://github.com/giripriyadarshan/grafr) (`x86_64` and `aarch64`).
 
-**GPG Signing Key Fingerprint:** `CED6C117CF32AC79EDBDF3193A34B258F6DA2BBB`
+**GPG Signing Key Fingerprint:** `C0CD62BDFA1D478E12A9AE41EFC45376F3331ABD`
 
 ## Installation
 
